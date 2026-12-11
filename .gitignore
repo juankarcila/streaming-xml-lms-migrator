@@ -1,0 +1,10 @@
+/vendor/
+/.phpunit.result.cache
+/composer.lock
+/.venv/
+/__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+.DS_Store
+*.log

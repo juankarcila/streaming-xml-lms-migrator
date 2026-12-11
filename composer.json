@@ -1,0 +1,51 @@
+{
+    "name": "juankarcila/streaming-xml-lms-migrator",
+    "description": "Constant-memory XMLReader & Python SAX streaming ETL migrator for high-volume LMS datasets (11,000+ records) with idempotent dry-run/apply workflows, WP-CLI hooks, HS256 REST JWT authentication, and resilient Rclone/Vimeo media archival pipeline.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "php8",
+        "python",
+        "xml-sax",
+        "xmlreader",
+        "streaming-etl",
+        "wordpress",
+        "wp-cli",
+        "lms",
+        "jwt",
+        "rclone"
+    ],
+    "authors": [
+        {
+            "name": "Juan Camilo Arcila",
+            "homepage": "https://studiodigital.co"
+        }
+    ],
+    "require": {
+        "php": ">=8.2",
+        "ext-json": "*",
+        "ext-libxml": "*",
+        "ext-simplexml": "*",
+        "ext-xmlreader": "*"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^11.5 || ^12.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "LmsMigrator\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "LmsMigrator\\Tests\\": "tests/php/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit",
+        "lint": "find src tests/php -name '*.php' -exec php -l {} +"
+    },
+    "config": {
+        "sort-packages": true
+    }
+}
